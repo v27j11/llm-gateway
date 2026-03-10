@@ -1,0 +1,24 @@
+# FastAPI and Web Framework
+fastapi>=0.104.1
+uvicorn>=0.24.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# LLM and Embeddings
+requests>=2.31.0
+sentence-transformers>=2.2.2
+numpy>=1.24.3
+
+# Caching
+redis>=5.0.1
+
+# Monitoring & Metrics
+prometheus-client>=0.19.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Development (optional)
+pytest>=7.4.3
+pytest-asyncio>=0.21.1
+httpx>=0.25.2
