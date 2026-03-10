@@ -400,24 +400,7 @@ curl -X POST http://localhost:8000/cache/clear
 
 **Monitoring:**
 - prometheus-client 0.19.0+
-
----
-
-## 🧪 Testing
-
-```bash
-# Unit tests
-pytest tests/ -v
-
-# Check health
-curl http://localhost:8000/health
-
-# Make test queries
-curl -X POST http://localhost:8000/query \
-  -H "Content-Type: application/json" \
-  -d '{"prompt": "test"}'
-```
-
+  
 ---
 
 ## 📝 Environment Variables
@@ -492,8 +475,3 @@ MIT License - see LICENSE file for details.
 | Grafana | ✅ Ready |
 | Documentation | ✅ Complete |
 
----
-
-**Made with ❤️**
-
-Last Updated: March 10, 2026
